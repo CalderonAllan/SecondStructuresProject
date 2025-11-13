@@ -1,0 +1,90 @@
+===== NETWORK REPORT =====
+Stations: 11
+Routes: 72
+
+[Stations]
+- a | a @ (375, 197)
+- aa | aa @ (527.85, 512.9)
+- b | b @ (300, 520)
+- c | c @ (260, 260)
+- cc | cc @ (746.35, 289.8)
+- d | d @ (620, 180)
+- e | e @ (340, 380)
+- k | k @ (84.477, 156.886)
+- v | v @ (480, 330)
+- x | x @ (880, 360)
+- y | y @ (940, 220)
+
+[Routes]
+- a -> v | base=3 | incidentExtra=0 | effective=3 | closed=no
+- v -> a | base=3 | incidentExtra=0 | effective=3 | closed=no
+- a -> b | base=7 | incidentExtra=0 | effective=7 | closed=no
+- b -> a | base=7 | incidentExtra=0 | effective=7 | closed=no
+- v -> aa | base=4 | incidentExtra=0 | effective=4 | closed=no
+- aa -> v | base=4 | incidentExtra=0 | effective=4 | closed=no
+- aa -> cc | base=6 | incidentExtra=0 | effective=6 | closed=no
+- cc -> aa | base=6 | incidentExtra=0 | effective=6 | closed=no
+- aa -> b | base=2 | incidentExtra=0 | effective=2 | closed=no
+- b -> aa | base=2 | incidentExtra=0 | effective=2 | closed=no
+- b -> c | base=5 | incidentExtra=0 | effective=5 | closed=no
+- c -> b | base=5 | incidentExtra=0 | effective=5 | closed=no
+- c -> a | base=9 | incidentExtra=0 | effective=9 | closed=no
+- a -> c | base=9 | incidentExtra=0 | effective=9 | closed=no
+- cc -> d | base=8 | incidentExtra=0 | effective=8 | closed=no
+- d -> cc | base=8 | incidentExtra=0 | effective=8 | closed=no
+- d -> e | base=3 | incidentExtra=0 | effective=3 | closed=no
+- e -> d | base=3 | incidentExtra=0 | effective=3 | closed=no
+- e -> b | base=4 | incidentExtra=0 | effective=4 | closed=no
+- b -> e | base=4 | incidentExtra=0 | effective=4 | closed=no
+- cc -> x | base=7 | incidentExtra=0 | effective=7 | closed=no
+- x -> cc | base=7 | incidentExtra=0 | effective=7 | closed=no
+- x -> y | base=5 | incidentExtra=0 | effective=5 | closed=no
+- y -> x | base=5 | incidentExtra=0 | effective=5 | closed=no
+- y -> e | base=6 | incidentExtra=0 | effective=6 | closed=no
+- e -> y | base=6 | incidentExtra=0 | effective=6 | closed=no
+- v -> d | base=10 | incidentExtra=0 | effective=10 | closed=no
+- d -> v | base=10 | incidentExtra=0 | effective=10 | closed=no
+- a -> d | base=11 | incidentExtra=0 | effective=11 | closed=no
+- d -> a | base=11 | incidentExtra=0 | effective=11 | closed=no
+- c -> d | base=2 | incidentExtra=0 | effective=2 | closed=no
+- d -> c | base=2 | incidentExtra=0 | effective=2 | closed=no
+- aa -> x | base=9 | incidentExtra=0 | effective=9 | closed=no
+- x -> aa | base=9 | incidentExtra=0 | effective=9 | closed=no
+- b -> cc | base=12 | incidentExtra=0 | effective=12 | closed=no
+- cc -> b | base=12 | incidentExtra=0 | effective=12 | closed=no
+- a -> v | base=3 | incidentExtra=0 | effective=3 | closed=yes
+- v -> a | base=3 | incidentExtra=0 | effective=3 | closed=no
+- a -> b | base=7 | incidentExtra=0 | effective=7 | closed=no
+- b -> a | base=7 | incidentExtra=0 | effective=7 | closed=no
+- v -> aa | base=4 | incidentExtra=0 | effective=4 | closed=no
+- aa -> v | base=4 | incidentExtra=0 | effective=4 | closed=no
+- aa -> cc | base=6 | incidentExtra=0 | effective=6 | closed=no
+- cc -> aa | base=6 | incidentExtra=0 | effective=6 | closed=no
+- aa -> b | base=2 | incidentExtra=0 | effective=2 | closed=no
+- b -> aa | base=2 | incidentExtra=0 | effective=2 | closed=no
+- b -> c | base=5 | incidentExtra=0 | effective=5 | closed=no
+- c -> b | base=5 | incidentExtra=0 | effective=5 | closed=no
+- c -> a | base=9 | incidentExtra=0 | effective=9 | closed=no
+- a -> c | base=9 | incidentExtra=0 | effective=9 | closed=no
+- cc -> d | base=8 | incidentExtra=0 | effective=8 | closed=no
+- d -> cc | base=8 | incidentExtra=0 | effective=8 | closed=no
+- d -> e | base=3 | incidentExtra=0 | effective=3 | closed=no
+- e -> d | base=3 | incidentExtra=0 | effective=3 | closed=no
+- e -> b | base=4 | incidentExtra=0 | effective=4 | closed=no
+- b -> e | base=4 | incidentExtra=0 | effective=4 | closed=no
+- cc -> x | base=7 | incidentExtra=0 | effective=7 | closed=no
+- x -> cc | base=7 | incidentExtra=0 | effective=7 | closed=no
+- x -> y | base=5 | incidentExtra=0 | effective=5 | closed=no
+- y -> x | base=5 | incidentExtra=0 | effective=5 | closed=no
+- y -> e | base=6 | incidentExtra=0 | effective=6 | closed=no
+- e -> y | base=6 | incidentExtra=0 | effective=6 | closed=no
+- v -> d | base=10 | incidentExtra=0 | effective=10 | closed=no
+- d -> v | base=10 | incidentExtra=0 | effective=10 | closed=no
+- a -> d | base=11 | incidentExtra=0 | effective=11 | closed=no
+- d -> a | base=11 | incidentExtra=0 | effective=11 | closed=no
+- c -> d | base=2 | incidentExtra=0 | effective=2 | closed=no
+- d -> c | base=2 | incidentExtra=0 | effective=2 | closed=no
+- aa -> x | base=9 | incidentExtra=0 | effective=9 | closed=no
+- x -> aa | base=9 | incidentExtra=0 | effective=9 | closed=no
+- b -> cc | base=12 | incidentExtra=0 | effective=12 | closed=no
+- cc -> b | base=12 | incidentExtra=0 | effective=12 | closed=no
